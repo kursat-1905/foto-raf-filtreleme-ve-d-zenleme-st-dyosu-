@@ -1,0 +1,23 @@
+SUNUM TASLAĞI (5 DAKİKA)
+
+Slayt 1 – Proje Tanıtımı (45 sn)
+Fotoğraf Filtre ve Düzenleme Stüdyosu. Amaç temel fotoğraf işlemlerini kolay bir arayüzde birleştirmek.
+
+Slayt 2 – Kullanılan Teknolojiler (30 sn)
+Python, OpenCV, NumPy, Pillow, Streamlit. CPU üzerinde çalışır; hazır yapay zekâ modeli kullanılmaz.
+
+Slayt 3 – İş Akışı ve Yöntemler (45 sn)
+Fotoğraf yükleme → parlaklık/kontrast → seçilen filtre → döndürme → sonucu gösterme/indirme.
+Gauss ve medyan filtre, Canny kenar bulma, gri tonlama ve keskinleştirme.
+
+Slayt 4 – Canlı Demo (2 dk)
+Fotoğraf yükle. Parlaklığı ve kontrastı değiştir. Gri tonlama veya Gauss filtresi seç. Canny ile kenarları göster. Fotoğrafı döndür ve indir.
+
+Slayt 5 – Sonuç (1 dk)
+Birden fazla temel görüntü işleme yöntemi tek arayüzde toplandı. Sonuç fotoğrafla karşılaştırılabiliyor ve dosya olarak indirilebiliyor.
+
+Soru-cevap için hazırlık:
+- Gauss filtre ne yapar? Görüntüyü yumuşatır, gürültüyü azaltmaya yardımcı olur.
+- Medyan filtre ne zaman kullanılır? Özellikle tuz-biber gürültüsünde etkili olabilir.
+- Canny ne üretir? Görüntüdeki kenarları belirginleştiren ikili bir çıktı.
+- Kontrast nasıl ayarlanır? Piksel değerleri alpha katsayısı ile ölçeklenir; beta parlaklık ekler.

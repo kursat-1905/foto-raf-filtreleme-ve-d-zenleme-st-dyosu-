@@ -1,0 +1,33 @@
+FOTOĞRAF FİLTRE VE DÜZENLEME STÜDYOSU
+Görüntü İşleme Teknikleri – Dönem Projesi
+
+1. Giriş ve Proje Özeti
+Bu proje, temel fotoğraf düzenleme işlemlerini tek bir kullanıcı arayüzünde sunan bir uygulamadır. Kullanıcı JPG veya PNG formatında fotoğraf yükler; parlaklık, kontrast, filtre ve döndürme işlemleri uygular; sonucu görüntüler ve PNG olarak indirir. Proje, Görüntü İşleme Teknikleri proje konuları dokümanındaki 1. Fotoğraf Filtre ve Düzenleme Stüdyosu konusunu temel alır.
+
+2. Kullanılan Teknolojiler
+Python, OpenCV, NumPy, Pillow ve Streamlit kullanılmıştır. Uygulama CPU üzerinde çalışacak şekilde tasarlanmıştır. Streamlit dosya yükleme, ayar kontrolleri ve sonuç görüntüleme arayüzünü sağlar. OpenCV görüntü işleme adımlarını gerçekleştirir.
+
+3. Sistem Mimarisi
+Sistem tek uygulama dosyasından oluşur:
+- app.py: Kullanıcı arayüzü, fotoğrafı okuma, işleme seçenekleri ve indirme.
+- requirements.txt: Gerekli Python kütüphaneleri.
+- README.md: Kurulum ve kullanım yönergeleri.
+İş akışı: Fotoğraf yükle → BGR görüntüye dönüştür → parlaklık/kontrast uygula → seçilen filtreyi uygula → döndür → sonucu göster → PNG indir.
+
+4. Görüntü İşleme Yöntemleri
+- Parlaklık/kontrast: cv2.convertScaleAbs kullanılır. alpha kontrast çarpanını, beta parlaklık eklemesini temsil eder.
+- Gri tonlama: cv2.cvtColor ile görüntü tek kanallı griye çevrilir; arayüzde gösterim için tekrar üç kanala dönüştürülür.
+- Gauss bulanıklaştırma: cv2.GaussianBlur, 5×5 çekirdek kullanarak küçük ayrıntıları ve gürültüyü yumuşatır.
+- Medyan filtre: cv2.medianBlur, 5 komşuluk boyutuyla özellikle tuz-biber gürültüsünü azaltmak için kullanılabilir.
+- Kenar bulma: cv2.Canny, gri görüntüde 75 ve 150 eşik değerleriyle kenarları çıkarır.
+- Keskinleştirme: cv2.filter2D ile merkez katsayısı 5, komşu katsayıları -1 olan kernel uygulanır.
+- Döndürme: cv2.rotate ile 90°, 180° veya 270° dönüş sağlanır.
+
+5. Ek Özellikler
+Kullanıcı parlaklık ve kontrast değerlerini kaydırıcılarla değiştirebilir ve orijinal fotoğraf ile işlenmiş sonucu yan yana karşılaştırabilir. İşlenmiş dosyayı indirme özelliği vardır.
+
+6. Sonuçlar ve Sorunlar
+Uygulama, temel görüntü filtrelerini etkileşimli olarak denemeyi sağlar. Sonuçlar fotoğrafın ışığı, çözünürlüğü ve içeriğine göre değişebilir. Çok yüksek kontrast/parlaklık bazı detayların kaybolmasına neden olabilir. Kenar bulma eşikleri farklı fotoğraflarda yeniden ayarlanabilir.
+
+7. GitHub Adresi
+GitHub reposu oluşturulduktan sonra bağlantı buraya eklenmelidir: [GitHub bağlantısı]
